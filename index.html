@@ -35,7 +35,7 @@ html,body{
   flex-direction:column;
   justify-content:center;
   align-items:center;
-  padding:20px 16px;
+  padding:12px 16px;
   color:#fff;
   text-align:center;
   background:
@@ -58,30 +58,41 @@ html,body{
 }
 
 /* LANGUAGE SWITCHER */
+/* LANGUAGE SWITCHER */
 .language-switcher{
   display:flex;
   align-items:center;
-  gap:5px;
-  padding:5px;
-  border-radius:30px;
+  justify-content:center;
+  gap:8px;
+  padding:7px;
+  margin-bottom:5px;
+  border-radius:35px;
   background:#171717;
-  border:1px solid rgba(255,173,64,.5);
-  box-shadow:0 0 18px rgba(255,130,0,.2);
+  border:1px solid rgba(255,173,64,.65);
+  box-shadow:0 0 22px rgba(255,130,0,.3);
+  position:relative;
+  z-index:10;
 }
 
 .language-switcher button{
-  min-width:65px;
-  padding:10px 15px;
+  min-width:85px;
+  min-height:44px;
+  padding:12px 20px;
   border:0;
-  border-radius:25px;
+  border-radius:28px;
   background:transparent;
-  color:#aaa;
-  font-size:13px;
-  font-weight:900;
+  color:#fff;
+  font-size:15px;
+  font-weight:1000;
   cursor:pointer;
   transition:.2s;
 }
 
+.language-switcher button.active{
+  background:linear-gradient(135deg,#ff7800,#ffc400);
+  color:#111;
+  box-shadow:0 0 18px rgba(255,140,0,.55);
+}
 .language-switcher button.active{
   background:linear-gradient(135deg,#ff7800,#ffc400);
   color:#111;
